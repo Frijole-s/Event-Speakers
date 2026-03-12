@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(220, 220, 220);
+}
+
+.header{
+    background-color: blue;
+    padding: 2em;
+    text-align: center;
+}
+
+.heads{
+    color: whitesmoke;
+}
+
+.cards{
+    background-color: azure;
+    padding: 1em;
+    /* margin: 25px; */
+    width: 100%;
+    height: 25em;
+    text-align: center;
+}
+
+.cards p{
+    padding: 5px;
+    
+}
+
+#help{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
